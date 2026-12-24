@@ -1,8 +1,10 @@
-str = input("Enter a Phrase: ")
-clean = ""
-for i in str:
-    if i.isalpha() or i.isspace():
-        clean = clean + i
+password = input("Enter your password: ")
+re_enter_password = input("Re-enter your password: ")
+
+if password == re_enter_password:
+    print("Password confirmed.")
+else:
+    if password.casefold() == re_enter_password.casefold():
+        print("Please check for the cases and Try again.")
     else:
-        clean = clean + " "
-print(clean)
+        print("Passwords do not match.")
