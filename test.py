@@ -1,14 +1,7 @@
 url = input("Enter the URL: ")
-# Extract the protocol
-protocol = url[0 : url.find(":")]
-# Extract the domain
-dot1 = url.find(".")
-dot2 = url.find(".", dot1 + 1)
-
-domain = url[dot1 + 1 : dot2]
-# Extract the page
-page = url[url.find("/", dot2) :]
-
-print("Protocol: ", protocol)
-print("Domain: ", domain)
-print("Page: ", page)
+protocol = url.split(":")[0]
+print("Protocol:", protocol)
+domain = url.split(".", 2)[1]
+print("Domain:", domain)
+page = url.split("com")[1]
+print("Page:", page)
