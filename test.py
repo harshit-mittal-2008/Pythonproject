@@ -1,7 +1,8 @@
-str = input("Enter a string: ")
+str = input("Enter a Phrase: ")
+str = str.replace(" ", "")
 str = str.casefold()
 revstr = str[::-1]
 if str == revstr:
-    print("The string is a palindrome.")
+    print("The phrase is a palindrome.")
 else:
-    print("The string is not a palindrome.")
+    print("The phrase is not a palindrome.")
